@@ -1,0 +1,32 @@
+# Maven
+target/
+*.jar
+*.war
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# Logs
+*.log
+logs/
+
+# ======================================
+# SECURITE - Variables sensibles
+# NE JAMAIS committer ces fichiers !
+# ======================================
+.env
+.env.local
+.env.prod
+*.env
+
+# Config locale avec credentials
+application-local.properties
+application-secret.properties
+
+# Secrets
+secrets/
+credentials/
